@@ -1,0 +1,42 @@
+.sidebar {
+    position: sticky;
+    top: calc(var(--header-height) + 24px);
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.sidebarAd {
+    background: var(--color-bg-subtle);
+    border: 1px dashed var(--color-border);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    min-height: 600px;
+    width: 160px;
+}
+
+.adContent {
+    color: #94a3b8;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.adLabel {
+    font-size: 0.75rem;
+    color: #cbd5e1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    writing-mode: horizontal-tb;
+}
+
+@media (max-width: 1024px) {
+    .sidebar {
+        display: none;
+    }
+}
